@@ -18,7 +18,7 @@ SELECT
     LATITUDE,
     LONGITUDE,
     ST_ASWKB(GEOGRAPHY) AS GEOMETRY_WKB
-FROM DATA_LAKE__NCL.GEOSPATIAL_OBJECTS.CTYUA_DEC24
+FROM REFERENCE.GEO.BOROUGH_CTYUA_24
 WHERE AREA_NAME IN (
     'Barnet', 'Brent', 'Camden', 'Ealing', 'Enfield',
     'Hammersmith and Fulham', 'Haringey', 'Harrow',
